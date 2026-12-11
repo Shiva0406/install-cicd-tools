@@ -1,5 +1,5 @@
 # KIND Kubernetes Cluster on AWS EC2 
-
+ 
 This project creates a **3-node Kubernetes cluster using KIND (Kubernetes IN Docker)** on an **Ubuntu EC2 instance**.
 
 ## Architecture
